@@ -1,0 +1,48 @@
+.div{
+    margin-left: 600px;
+    margin-right: 500px;
+    background-color: aqua;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+.btn{
+    background-color: rgb(253, 64, 64);
+    border-radius: 5px;
+    padding: 7px;
+    text-align: center;
+    margin-left: 75px;
+}
+#add{
+    text-align: center;
+    background-color: aqua;
+    margin-left: 600px;
+    border-radius:7px ;
+    font-size: 20px;
+    padding:7px ;
+}
+h1{
+    text-align: center;
+
+}
+body{
+    background-color: wheat;
+}
+dialog{
+    background-color: aquamarine;
+    border-radius: 15px;
+}
+#submit{
+    margin-top: 7px;
+    border-radius: 5px;
+    margin-left: 40px;
+    background-color: rgb(159, 60, 252);
+    font-size: 15px;
+}
+#close{
+    margin-left: 35px;
+    border-radius: 5px;
+    background-color: rgb(253, 54, 54);
+    font-size: 15px;
+}

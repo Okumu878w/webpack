@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>library</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <dialog id="dialog">
+        <form id="form">
+        <label for="name" >Title:</label>
+        <input type="text" id="title" required="required" style="margin-bottom: 12px;border-radius: 7px;"><br>
+        <label for="author">Author:</label>
+        <input type="text" id="author" required="required" style="margin-bottom: 12px;border-radius: 7px;"><br>
+        <label for="page">Pages:</label>
+        <input type="number" id="page" required="required" style="margin-bottom: 12px;border-radius: 7px;"><br>
+        <label for="read">Read?</label>
+        <select name="choose"  id="stat" required="required" style="margin-bottom: 12px;border-radius: 7px;">
+            <option value=""disabled selected hidden>Select an option...</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select><br>
+        <button type="submit" id="submit" >Submit</button>
+        <button type="submit" id="close" >Close</button>
+     </form>
+
+    </dialog>
+    <h1>Library</h1>
+<button id="add">add book +</button>
+<div id="data">
+
+
+</div>
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
